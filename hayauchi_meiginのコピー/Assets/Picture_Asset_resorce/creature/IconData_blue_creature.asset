@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a4fd8de6b1546859a404b4c478e76a, type: 3}
+  m_Name: IconData_blue_creature
+  m_EditorClassIdentifier: Assembly-CSharp::Hayauchi.IconData
+  sprite: {fileID: 1720467295, guid: 526c00322c61599419e368362857a900, type: 3}
+  tags:
+  - blue
+  iconId: edb157063d704c64b5226ba4caf6d150

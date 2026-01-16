@@ -1,0 +1,623 @@
+[
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement.cs",
+    "qualname": "Movement.n",
+    "container": "Movement",
+    "name": "n",
+    "signature": "public void Motion (float speed, float jump, Rigidbody2D rdbdy, bool grounded, bool isScout, Transform sprite){",
+    "start_line": 12,
+    "end_line": 57
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement.cs",
+    "qualname": "Movement.f",
+    "container": "Movement",
+    "name": "f",
+    "signature": "if(grounded){",
+    "start_line": 27,
+    "end_line": 29
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement.cs",
+    "qualname": "Movement.f",
+    "container": "Movement",
+    "name": "f",
+    "signature": "if (grounded && isScout) {",
+    "start_line": 31,
+    "end_line": 40
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement.cs",
+    "qualname": "Movement.f",
+    "container": "Movement",
+    "name": "f",
+    "signature": "if(canDoubleJump){",
+    "start_line": 35,
+    "end_line": 38
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(sprite.localScale.x > 1){",
+    "start_line": 44,
+    "end_line": 46
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(sprite.localScale.x < 1){",
+    "start_line": 51,
+    "end_line": 53
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/CharSwitch.cs",
+    "qualname": "CharSwitch.t",
+    "container": "CharSwitch",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 21,
+    "end_line": 31
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/CharSwitch.cs",
+    "qualname": "CharSwitch.r",
+    "container": "CharSwitch",
+    "name": "r",
+    "signature": "for(int x = 0; x<6; x++){",
+    "start_line": 25,
+    "end_line": 29
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/CharSwitch.cs",
+    "qualname": "CharSwitch.f",
+    "container": "CharSwitch",
+    "name": "f",
+    "signature": "if(Character != characters[x]){",
+    "start_line": 26,
+    "end_line": 28
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/CharSwitch.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 34,
+    "end_line": 136
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/CharSwitch.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if (currentPlayer == 6) {",
+    "start_line": 40,
+    "end_line": 42
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "Demoman_Move.t",
+    "container": "Demoman_Move",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 26,
+    "end_line": 29
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void FixedUpdate(){",
+    "start_line": 30,
+    "end_line": 32
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 35,
+    "end_line": 48
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "n",
+    "container": "",
+    "name": "n",
+    "signature": "public void GroundDetection(){",
+    "start_line": 51,
+    "end_line": 59
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance < 0.03){",
+    "start_line": 53,
+    "end_line": 55
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance > 0.03){",
+    "start_line": 56,
+    "end_line": 58
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "g",
+    "container": "",
+    "name": "g",
+    "signature": "public void Shooting(){",
+    "start_line": 60,
+    "end_line": 74
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(bulletStrength > 600){",
+    "start_line": 61,
+    "end_line": 63
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(Movement.facingRight){",
+    "start_line": 67,
+    "end_line": 69
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Demoman_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(!Movement.facingRight){",
+    "start_line": 70,
+    "end_line": 72
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "Heavy_Move.t",
+    "container": "Heavy_Move",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 30,
+    "end_line": 32
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void FixedUpdate(){",
+    "start_line": 33,
+    "end_line": 37
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 40,
+    "end_line": 73
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(PressedDown){",
+    "start_line": 53,
+    "end_line": 72
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(loadingCounter <= 0){",
+    "start_line": 55,
+    "end_line": 71
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(shotCounter <= 0){",
+    "start_line": 57,
+    "end_line": 69
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(Movement.facingRight){",
+    "start_line": 62,
+    "end_line": 64
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(!Movement.facingRight){",
+    "start_line": 65,
+    "end_line": 67
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "n",
+    "container": "",
+    "name": "n",
+    "signature": "public void GroundDetection(){",
+    "start_line": 77,
+    "end_line": 86
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance == 0){",
+    "start_line": 80,
+    "end_line": 82
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Heavy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance != 0){",
+    "start_line": 83,
+    "end_line": 85
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "Scout_Move.t",
+    "container": "Scout_Move",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 28,
+    "end_line": 30
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void FixedUpdate(){",
+    "start_line": 31,
+    "end_line": 36
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 39,
+    "end_line": 47
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "n",
+    "container": "",
+    "name": "n",
+    "signature": "public void GroundDetection(){",
+    "start_line": 50,
+    "end_line": 59
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance < 0.03){",
+    "start_line": 52,
+    "end_line": 54
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance > 0.03){",
+    "start_line": 55,
+    "end_line": 57
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "t",
+    "container": "",
+    "name": "t",
+    "signature": "public void Shoot(){",
+    "start_line": 60,
+    "end_line": 83
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(Movement.facingRight){",
+    "start_line": 71,
+    "end_line": 76
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Scout_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(!Movement.facingRight){",
+    "start_line": 77,
+    "end_line": 82
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "Soldier_Move.t",
+    "container": "Soldier_Move",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 27,
+    "end_line": 30
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void FixedUpdate(){",
+    "start_line": 31,
+    "end_line": 36
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 39,
+    "end_line": 51
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "n",
+    "container": "",
+    "name": "n",
+    "signature": "public void GroundDetection(){",
+    "start_line": 56,
+    "end_line": 64
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance < 0.03){",
+    "start_line": 58,
+    "end_line": 60
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance > 0.03){",
+    "start_line": 61,
+    "end_line": 63
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "g",
+    "container": "",
+    "name": "g",
+    "signature": "public void Shooting(){",
+    "start_line": 65,
+    "end_line": 78
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(bulletStrengh > 500){",
+    "start_line": 66,
+    "end_line": 68
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(Movement.facingRight){",
+    "start_line": 71,
+    "end_line": 73
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Soldier_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(!Movement.facingRight){",
+    "start_line": 74,
+    "end_line": 76
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "Sniper_Move.t",
+    "container": "Sniper_Move",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 24,
+    "end_line": 26
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void FixedUpdate(){",
+    "start_line": 27,
+    "end_line": 33
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 36,
+    "end_line": 45
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "n",
+    "container": "",
+    "name": "n",
+    "signature": "public void GroundDetection(){",
+    "start_line": 49,
+    "end_line": 58
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance < 0.03){",
+    "start_line": 52,
+    "end_line": 54
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance > 0.03){",
+    "start_line": 55,
+    "end_line": 57
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "t",
+    "container": "",
+    "name": "t",
+    "signature": "public void Shoot(){",
+    "start_line": 59,
+    "end_line": 69
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(Movement.facingRight){",
+    "start_line": 62,
+    "end_line": 64
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Sniper_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(!Movement.facingRight){",
+    "start_line": 65,
+    "end_line": 67
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "Spy_Move.t",
+    "container": "Spy_Move",
+    "name": "t",
+    "signature": "void Start () {",
+    "start_line": 25,
+    "end_line": 27
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void FixedUpdate(){",
+    "start_line": 28,
+    "end_line": 32
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "e",
+    "container": "",
+    "name": "e",
+    "signature": "void Update () {",
+    "start_line": 35,
+    "end_line": 44
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "n",
+    "container": "",
+    "name": "n",
+    "signature": "public void GroundDetection(){",
+    "start_line": 46,
+    "end_line": 55
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance < 0.03){",
+    "start_line": 49,
+    "end_line": 51
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(hit.distance > 0.03){",
+    "start_line": 52,
+    "end_line": 54
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "g",
+    "container": "",
+    "name": "g",
+    "signature": "public void Shooting(){",
+    "start_line": 56,
+    "end_line": 66
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(Movement.facingRight){",
+    "start_line": 60,
+    "end_line": 62
+  },
+  {
+    "file": "/Users/shiotanieiichirou/Desktop/hayauchi_meigin/hayauchi_meigin_copy/hayauchi_meiginのコピー/Assets/Enviromental/Character/MainAsset/DemoScene/Scripts/Movement Scripts/PlayerScripts/Spy_Move.cs",
+    "qualname": "f",
+    "container": "",
+    "name": "f",
+    "signature": "if(!Movement.facingRight){",
+    "start_line": 63,
+    "end_line": 65
+  }
+]
